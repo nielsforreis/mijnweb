@@ -1,0 +1,19 @@
+ideeën voor update REIS@)#) website
+
+afgeronde hoeken - moderner
+
+chatkleur van skyblue, naar deepskyblue
+
+clip-path voor menu:
+
+.gordijn
+    {display: inline-block;
+     clip-path: inset(0 75% 0 0);
+     transition: clip-path 0.5s;}
+
+.gordijn:hover 
+    {clip-path: inset(0 0 0 0);}
+
+In wachtwoord invoeren ook met enter controleren.
+
+de zwarte-rand-helemaal 3px naar 2px

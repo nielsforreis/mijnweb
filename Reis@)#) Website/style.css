@@ -1,0 +1,110 @@
+header h4 
+    {color: red;}
+
+header a,
+header a:visited 
+    {color: black;}
+
+a 
+    {color: blue;}
+
+a:visited 
+    {color: purple;}
+
+a:active 
+    {color: grey;}
+
+.wazig
+    {filter: blur(20px);}
+
+.niet-wazig
+    {filter: none;
+    -webkit-filter: none;}
+
+footer 
+    {background-color: black;
+     color: white;}
+
+footer a,
+footer a:visited,
+footer a:active 
+    {text-decoration: none;
+     color: white;}
+
+nav 
+    {display: flex;
+     gap: 40px;}
+
+.geen-onderstreping 
+    {text-decoration: none;}
+
+.afgeronde-hoek 
+    {border-radius: 20px;}
+
+.zwarte-rand 
+    {border: 1px solid black;
+     border-left: none;
+     border-top: none;
+     margin-top: 0;}
+
+.zwarte-rand-helemaal li 
+    {border: 3px solid;
+     padding: 10px;
+     margin-bottom: 10px;
+     border-radius: 20px;
+     display: block;}
+
+.heel-vak 
+    {display: block;}
+
+.rand-rood 
+    {border-color: red;
+     color: red;}
+
+.rand-oranje 
+    {border-color: orange;
+     color: orange;}
+
+.rand-geel 
+    {border-color: yellow;
+     color: yellow;}
+
+.rand-groen 
+    {border-color: green;
+     color: green;}
+
+.rand-lichtgroen 
+    {border-color: lightgreen;
+     color: lightgreen;}
+
+.rand-donkergroen 
+    {border-color: darkgreen;
+     color: darkgreen;}
+
+.rand-blauw 
+    {border-color: blue;
+     color: blue;}
+
+.rand-lichtblauw 
+    {border-color: skyblue;
+     color: skyblue;}
+
+.rand-donkerblauw 
+    {border-color: darkblue;
+     color: darkblue;}
+
+.rand-roze 
+    {border-color: pink;
+     color: pink;}
+
+.rand-paars 
+    {border-color: purple;
+     color: purple;}
+
+.rand-bruin 
+    {border-color: brown;
+     color: brown;}
+
+.rand-grijs 
+    {border-color: grey;
+     color: grey;}
